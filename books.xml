@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book id="1" category="fiction">
+    <title lang="ja">吾輩は猫である</title>
+    <author>夏目漱石</author>
+    <year>1905</year>
+    <price>980</price>
+    <description>明治時代の文豪・夏目漱石の代表作。猫の視点から人間社会を風刺した小説。</description>
+  </book>
+  <book id="2" category="fiction">
+    <title lang="ja">羅生門</title>
+    <author>芥川龍之介</author>
+    <year>1915</year>
+    <price>660</price>
+    <description>下人と老婆の対話を通じて、人間の利己心と道徳を描いた短編小説。</description>
+  </book>
+  <book id="3" category="technical">
+    <title lang="ja">XMLマスターガイド</title>
+    <author>山田花子</author>
+    <year>2020</year>
+    <price>3200</price>
+    <description>XML・XPath・XSLTを網羅した実践的な技術書。</description>
+  </book>
+  <book id="4" category="technical">
+    <title lang="ja">JavaScript完全ガイド</title>
+    <author>田中一郎</author>
+    <year>2022</year>
+    <price>4500</price>
+    <description>モダンJavaScriptの基礎から応用まで詳しく解説した入門書。</description>
+  </book>
+  <book id="5" category="science">
+    <title lang="ja">宇宙の始まりと終わり</title>
+    <author>鈴木次郎</author>
+    <year>2021</year>
+    <price>2800</price>
+    <description>最新の宇宙論をわかりやすく解説したサイエンス書。</description>
+  </book>
+</bookstore>
